@@ -1,0 +1,13 @@
+package model.utility;
+
+public class TrackStudentId {
+public static int sId;
+
+public static int getStudentId() {
+	return sId;
+}
+
+public static void setStudentId(Integer id) {
+	sId = id;
+}
+}
